@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gajodhar Zoo World - Online Registration</title>
+</head>
+<body bgcolor="#F0FDF4"> 
+    <center>
+        <img src="https://www.shutterstock.com/image-vector/zoo-map-enclosures-animals-outdoor-260nw-2148595493.jpg"
+             alt="Gajodhar Zoo World Entrance Banner"
+             onerror="this.onerror=null;this.src='https://placehold.co/1200x400/22c55e/ffffff?text=Welcome+to+Gajodhar+Zoo+World';"
+             width="800"
+             border="2">
+        <h1><b>Welcome to Gajodhar Zoo World!</b></h1>
+        <p><em>Your wildest adventure is just a few clicks away. Please fill out the form below to book your visit.</em></p>
+        <hr width="75%">
+    </center>
+
+    <form action="#" method="post">
+
+        <table align="center" cellpadding="10" width="700">
+
+            <tr>
+                <td colspan="2">
+                    <fieldset>
+                        <legend><h2>👤 Personal Information</h2></legend>
+                        <table cellpadding="8">
+                            <tr>
+                                <td><label for="fullName"><b>Full Name:</b></label></td>
+                                <td><input type="text" id="fullName" name="fullName" size="30" required placeholder="Enter your full name"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="dob"><b>Date of Birth:</b></label></td>
+                                <td><input type="date" id="dob" name="dob" required></td>
+                            </tr>
+                        </table>
+                    </fieldset>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <fieldset>
+                        <legend><h2>📧 Contact Details</h2></legend>
+                        <table cellpadding="8">
+                            <tr>
+                                <td><label for="email"><b>Email Address:</b></label></td>
+                                <td><input type="email" id="email" name="email" size="30" required placeholder="you@example.com"></td>
+                            </tr>
+                            <tr>
+                                <td><label for="phone"><b>Phone Number:</b></label></td>
+                                <td><input type="tel" id="phone" name="phone" size="10" placeholder="(Optional)"></td>
+                            </tr>
+                        </table>
+                    </fieldset>
+                </td>
+            </tr>
+
+            <tr>
+                <td colspan="2">
+                    <fieldset>
+                        <legend><h2>📅 Your Visit Details</h2></legend>
+                        <table cellpadding="8">
+                            <tr>
+                                <td><label for="visitDate"><b>Preferred Visit Date:</b></label></td>
+                                <td><input type="date" id="visitDate" name="visitDate" required></td>
+                            </tr>
+                            <tr>
+                                <td><label for="adults"><b>Number of Adults:</b></label></td>
+                                <td><input type="number" id="adults" name="adults" min="1" value="1" required></td>
+                            </tr>
+                            <tr>
+                                <td><label for="children"><b>Number of Children:</b></label></td>
+                                <td><input type="number" id="children" name="children" min="0" value="0"></td>
+                            </tr>
+                             <tr>
+                                <td><label for="timeSlot"><b>Preferred Time Slot:</b></label></td>
+                                <td>
+                                    <select id="timeSlot" name="timeSlot" required>
+                                        <option value="">--Please choose a time--</option>
+                                        <option value="morning">9 AM - 11 AM</option>
+                                        <option value="late_morning">11 AM - 1 PM</option>
+                                        <option value="afternoon">1 PM - 3 PM</option>
+                                        <option value="late_afternoon">3 PM - 5 PM</option>
+                                    </select>
+                                </td>
+                            </tr>
+                        </table>
+                    </fieldset>
+                </td>
+            </tr>
+
+            <tr>
+                 <td colspan="2">
+                    <fieldset>
+                        <legend><h2>🦓 Animal Interests</h2></legend>
+                        <p align="center">Which animals are you most excited to see? (Check all that apply)</p>
+                        <table cellpadding="10" width="100%" align="center">
+                            <!-- Image Row -->
+                            <tr align="center">
+                                <td>
+                                    <img src="https://media.istockphoto.com/id/637521852/photo/lion-on-a-hill.jpg?s=612x612&w=0&k=20&c=PwkU__HOePpdRpAkY_RcbyHiALT91oaDUPXLlhy6kOE=" 
+                                         alt="A majestic lion."
+                                         onerror="this.onerror=null;this.src='https://placehold.co/200x150/A855F7/ffffff?text=Big+Cats';"
+                                         width="200" border="1">
+                                </td>
+                                <td>
+                                     <img src="https://media.istockphoto.com/id/1520338461/photo/a-chimpanzee-portrait.jpg?s=612x612&w=0&k=20&c=olBmgTS-hPfbGZ3pCk9Jsmz54hFdbJDhTm6ejh4JEsg=" 
+                                         alt="A thoughtful chimpanzee."
+                                         onerror="this.onerror=null;this.src='https://placehold.co/200x150/F43F5E/ffffff?text=Primates';"
+                                         width="200" border="1">
+                                </td>
+                            </tr>
+                            <tr align="center">
+                                <td><input type="checkbox" id="interest_cats" name="interests" value="cats"> <label for="interest_cats"><b>Big Cats (Lions, Tigers)</b></label></td>
+                                <td><input type="checkbox" id="interest_primates" name="interests" value="primates"> <label for="interest_primates"><b>Primates (Monkeys, Gorillas)</b></label></td>
+                            </tr>
+
+                             <tr align="center">
+                                <td>
+                                     <img src="https://static.vecteezy.com/system/resources/previews/001/237/534/large_2x/colorful-chameleon-on-tree-branch-free-photo.jpg" 
+                                         alt="A colorful chameleon on a branch."
+                                         onerror="this.onerror=null;this.src='https://placehold.co/200x150/22C55E/ffffff?text=Reptiles';"
+                                         width="200" border="1">
+                                </td>
+                                <td>
+                                     <img src="https://img.freepik.com/premium-photo/vibrant-scarlet-macaw-parrot-perches-branch-its-bright-red-yellow-blue-plumage-standing-out-against-green-foliage_14117-614745.jpg" 
+                                         alt="A vibrant scarlet macaw parrot."
+                                         onerror="this.onerror=null;this.src='https://placehold.co/200x150/3B82F6/ffffff?text=Aviary';"
+                                         width="200" border="1">
+                                </td>
+                            </tr>
+                            <tr align="center">
+                               <td><input type="checkbox" id="interest_reptiles" name="interests" value="reptiles"> <label for="interest_reptiles"><b>Reptiles (Snakes, Crocodiles)</b></label></td>
+                               <td><input type="checkbox" id="interest_aviary" name="interests" value="aviary"> <label for="interest_aviary"><b>Aviary (Exotic Birds)</b></label></td>
+                            </tr>
+                        </table>
+                    </fieldset>
+                </td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <br>
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the zoo's terms and conditions.</label>
+                    <br><br>
+                    <input type="submit" value="Register For Your Visit!">
+                    <input type="reset" value="Clear Form">
+                </td>
+            </tr>
+        </table>
+    </form>
+    
+    <center>
+        <hr width="75%">
+        <p><b>Thank you for choosing Gajodhar Zoo World!</b></p>
+        <p><em>We can't wait to see you!</em></p>
+    </center>
+
+</body>
+</html>
+
